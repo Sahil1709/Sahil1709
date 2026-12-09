@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="600" height="300" viewBox="0 0 600 300" role="img" aria-label="terminal-ai — Describe what you want in plain English, get the exact shell command back, run it once you confirm.">
+<title>terminal-ai — Describe what you want in plain English, get the exact shell command back, run it once you confirm.</title>
+<style>
+text{font-family:'JetBrains Mono','Fira Code','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace;white-space:pre}
+.sans{font-family:'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif}
+.b{font-weight:700}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+.run{animation:run 7s linear infinite}
+@keyframes run{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
+.cur{animation:blink 1s steps(1,end) infinite}
+@keyframes blink{0%,50%{opacity:1}51%,100%{opacity:0}}
+.live{animation:live 1.6s ease-in-out infinite}
+@keyframes live{0%,100%{opacity:1}50%{opacity:.25}}
+</style>
+<defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="3.5" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="bloom" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="9"/>
+</filter>
+<pattern id="scanlines" width="4" height="3" patternUnits="userSpaceOnUse">
+  <rect width="4" height="1" fill="#FFFFFF" opacity="0.025"/>
+</pattern>
+
+<radialGradient id="aura" cx=".1" cy=".1" r=".7">
+  <stop offset="0" stop-color="#B6FF3B" stop-opacity=".2"/><stop offset="1" stop-color="#B6FF3B" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect x="1" y="1" width="598" height="298" rx="18" fill="#05060F" stroke="#1C2347" stroke-width="1.5"/>
+<rect x="1" y="1" width="598" height="298" rx="18" fill="url(#aura)"/>
+<rect class="run" x="1" y="1" width="598" height="298" rx="18" fill="none" stroke="#B6FF3B" stroke-width="2" pathLength="1000" stroke-dasharray="110 890" filter="url(#glow)"/>
+<rect x="436" y="64" width="128" height="96" rx="10" fill="#B6FF3B" fill-opacity=".05" stroke="#B6FF3B" stroke-opacity=".5"/><path d="M436,84 h128" stroke="#B6FF3B" stroke-opacity=".35"/><text x="452" y="126" font-size="30" fill="#B6FF3B" fill-opacity=".8" class="b">&gt;</text><rect class="cur" x="476" y="122" width="22" height="5" fill="#B6FF3B"/>
+<circle class="live" cx="36" cy="40" r="4" fill="#00F0FF"/>
+<text x="48" y="44" font-size="12" letter-spacing="1.5"><tspan fill="#7F8BA8">MODULE_03</tspan><tspan fill="#3A4466">  //  </tspan><tspan fill="#00F0FF">SHIPPED</tspan></text>
+<rect x="506.4" y="26" width="61.6" height="24" rx="12" fill="#3572A5" fill-opacity=".12" stroke="#3572A5" stroke-opacity=".7"/><text x="537.2" y="42" text-anchor="middle" font-size="11" fill="#3572A5" letter-spacing="1">PYTHON</text>
+<text class="b" x="32" y="100" font-size="34" fill="#E6F1FF">terminal-ai</text>
+<rect x="32" y="114" width="46" height="3" rx="1.5" fill="#B6FF3B" filter="url(#glow)"/>
+<text x="32" y="150" font-size="15" fill="#B4C0DC">Describe what you want in plain English,</text>
+<text x="32" y="173" font-size="15" fill="#B4C0DC">get the exact shell command back, run it</text>
+<text x="32" y="196" font-size="15" fill="#B4C0DC">once you confirm.</text>
+<rect x="32" y="242" width="81.6" height="26" rx="6" fill="#B6FF3B" fill-opacity=".08" stroke="#B6FF3B" stroke-opacity=".5"/><text x="44" y="259.5" font-size="12" fill="#B6FF3B">groq llm</text>
+<rect x="123.6" y="242" width="110.4" height="26" rx="6" fill="#B6FF3B" fill-opacity=".08" stroke="#B6FF3B" stroke-opacity=".5"/><text x="135.6" y="259.5" font-size="12" fill="#B6FF3B">pipx install</text>
+<rect x="244" y="242" width="124.8" height="26" rx="6" fill="#B6FF3B" fill-opacity=".08" stroke="#B6FF3B" stroke-opacity=".5"/><text x="256" y="259.5" font-size="12" fill="#B6FF3B">confirm → exec</text>
+<text x="568" y="260" text-anchor="end" font-size="13" fill="#7F8BA8" letter-spacing="1">OPEN ↗</text>
+<path d="M10,24 V10 H24" fill="none" stroke="#B6FF3B" stroke-width="2" opacity="0.5"/><path d="M576,10 H590 V24" fill="none" stroke="#B6FF3B" stroke-width="2" opacity="0.5"/><path d="M10,276 V290 H24" fill="none" stroke="#B6FF3B" stroke-width="2" opacity="0.5"/><path d="M576,290 H590 V276" fill="none" stroke="#B6FF3B" stroke-width="2" opacity="0.5"/>
+</svg>

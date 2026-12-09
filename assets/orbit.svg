@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-label="Tech orbit: Python, TypeScript, Rust, Java, FastAPI, React, Next.js, Django, Svelte, Node.js, Flask, PostgreSQL, Redis, Docker, AWS, LLMs · RAG, OpenSearch, GitHub Actions, MongoDB, Terraform">
+<title>Tech orbit: Python, TypeScript, Rust, Java, FastAPI, React, Next.js, Django, Svelte, Node.js, Flask, PostgreSQL, Redis, Docker, AWS, LLMs · RAG, OpenSearch, GitHub Actions, MongoDB, Terraform</title>
+<style>
+text{font-family:'JetBrains Mono','Fira Code','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace;white-space:pre}
+.sans{font-family:'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif}
+.b{font-weight:700}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+.ring{animation:dash 30s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-400}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 3.2s ease-out infinite}
+@keyframes pulse{from{transform:scale(1);opacity:.55}to{transform:scale(2.6);opacity:0}}
+.core{animation:breathe 4s ease-in-out infinite}
+@keyframes breathe{0%,100%{opacity:.75}50%{opacity:1}}
+</style>
+<defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="3.5" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="bloom" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="9"/>
+</filter>
+<pattern id="scanlines" width="4" height="3" patternUnits="userSpaceOnUse">
+  <rect width="4" height="1" fill="#FFFFFF" opacity="0.025"/>
+</pattern>
+
+<radialGradient id="coreFill" cx=".4" cy=".35" r=".7">
+  <stop offset="0" stop-color="#8B5CF6"/><stop offset=".55" stop-color="#2A1B6B"/><stop offset="1" stop-color="#05060F"/>
+</radialGradient>
+<radialGradient id="nebula" cx=".5" cy=".5" r=".5">
+  <stop offset="0" stop-color="#8B5CF6" stop-opacity=".28"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="coreText" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#00F0FF"/><stop offset="1" stop-color="#FF2BD6"/>
+</linearGradient>
+</defs>
+<rect x="1" y="1" width="1198" height="558" rx="18" fill="#05060F" stroke="#1C2347" stroke-width="1.5"/>
+<ellipse cx="600" cy="280" rx="420" ry="230" fill="url(#nebula)"/>
+<circle cx="761.74" cy="32.01" r="0.8" fill="#E6F1FF" opacity="0.26"/>
+<circle cx="181.86" cy="69.2" r="1.1" fill="#E6F1FF" opacity="0.55"/>
+<circle cx="120.85" cy="222.52" r="0.5" fill="#E6F1FF" opacity="0.19"/>
+<circle cx="289.89" cy="308.97" r="1.1" fill="#E6F1FF" opacity="0.24"/>
+<circle cx="773.87" cy="281.57" r="0.5" fill="#E6F1FF" opacity="0.35"/>
+<circle cx="342.7" cy="437.26" r="0.5" fill="#E6F1FF" opacity="0.46"/>
+<circle cx="414.69" cy="94.63" r="0.8" fill="#E6F1FF" opacity="0.20"/>
+<circle cx="460.72" cy="192.31" r="0.8" fill="#E6F1FF" opacity="0.42"/>
+<circle cx="956.27" cy="370.27" r="1.1" fill="#E6F1FF" opacity="0.21"/>
+<circle cx="1089.86" cy="57.82" r="0.8" fill="#E6F1FF" opacity="0.52"/>
+<circle cx="737.48" cy="433.62" r="1.1" fill="#E6F1FF" opacity="0.24"/>
+<circle cx="100.68" cy="337.41" r="0.8" fill="#E6F1FF" opacity="0.59"/>
+<circle cx="1012.17" cy="435.91" r="0.8" fill="#E6F1FF" opacity="0.28"/>
+<circle cx="757.39" cy="195.12" r="0.8" fill="#E6F1FF" opacity="0.31"/>
+<circle cx="797.4" cy="356.87" r="1.1" fill="#E6F1FF" opacity="0.44"/>
+<circle cx="726.59" cy="102.15" r="1.1" fill="#E6F1FF" opacity="0.26"/>
+<circle cx="556.22" cy="149.57" r="1.1" fill="#E6F1FF" opacity="0.46"/>
+<circle cx="274.75" cy="175.66" r="0.5" fill="#E6F1FF" opacity="0.25"/>
+<circle cx="57.24" cy="171.42" r="0.8" fill="#E6F1FF" opacity="0.18"/>
+<circle cx="1079.24" cy="292.25" r="1.1" fill="#E6F1FF" opacity="0.29"/>
+<circle cx="780.31" cy="209.9" r="1.1" fill="#E6F1FF" opacity="0.36"/>
+<circle cx="327.26" cy="138.38" r="1.1" fill="#E6F1FF" opacity="0.39"/>
+<circle cx="886.54" cy="225.65" r="1.1" fill="#E6F1FF" opacity="0.33"/>
+<circle cx="274.41" cy="498.82" r="1.1" fill="#E6F1FF" opacity="0.37"/>
+<circle cx="896.71" cy="433.33" r="0.5" fill="#E6F1FF" opacity="0.43"/>
+<circle cx="938.81" cy="222.64" r="0.5" fill="#E6F1FF" opacity="0.32"/>
+<circle cx="711.23" cy="244.66" r="0.8" fill="#E6F1FF" opacity="0.59"/>
+<circle cx="1018.5" cy="25.51" r="1.1" fill="#E6F1FF" opacity="0.20"/>
+<circle cx="1046.35" cy="380.42" r="1.1" fill="#E6F1FF" opacity="0.30"/>
+<circle cx="360.46" cy="95.92" r="0.5" fill="#E6F1FF" opacity="0.58"/>
+<circle cx="1035.99" cy="146.43" r="1.1" fill="#E6F1FF" opacity="0.49"/>
+<circle cx="608.91" cy="71.08" r="1.1" fill="#E6F1FF" opacity="0.28"/>
+<circle cx="761.18" cy="312.31" r="0.5" fill="#E6F1FF" opacity="0.32"/>
+<circle cx="207.4" cy="477.68" r="1.1" fill="#E6F1FF" opacity="0.56"/>
+<circle cx="714.78" cy="254.53" r="0.5" fill="#E6F1FF" opacity="0.57"/>
+<circle cx="1039.32" cy="419.2" r="0.8" fill="#E6F1FF" opacity="0.26"/>
+<circle cx="299.41" cy="292.33" r="0.5" fill="#E6F1FF" opacity="0.19"/>
+<circle cx="583.75" cy="53.22" r="1.1" fill="#E6F1FF" opacity="0.49"/>
+<circle cx="168.93" cy="248.14" r="1.1" fill="#E6F1FF" opacity="0.22"/>
+<circle cx="632.1" cy="311.17" r="0.5" fill="#E6F1FF" opacity="0.57"/>
+<circle cx="896.11" cy="351.14" r="1.1" fill="#E6F1FF" opacity="0.29"/>
+<circle cx="1174.37" cy="331.94" r="0.8" fill="#E6F1FF" opacity="0.55"/>
+<circle cx="543.72" cy="138.99" r="0.5" fill="#E6F1FF" opacity="0.30"/>
+<circle cx="702.44" cy="130.46" r="0.5" fill="#E6F1FF" opacity="0.15"/>
+<circle cx="841.1" cy="48.26" r="0.5" fill="#E6F1FF" opacity="0.56"/>
+<circle cx="1017.18" cy="54.01" r="0.5" fill="#E6F1FF" opacity="0.28"/>
+<circle cx="583.08" cy="278.83" r="1.1" fill="#E6F1FF" opacity="0.57"/>
+<circle cx="682.41" cy="246.88" r="0.8" fill="#E6F1FF" opacity="0.51"/>
+<circle cx="240.88" cy="66.53" r="0.8" fill="#E6F1FF" opacity="0.31"/>
+<circle cx="496.88" cy="434.64" r="0.5" fill="#E6F1FF" opacity="0.45"/>
+<circle cx="1161.63" cy="67.24" r="0.8" fill="#E6F1FF" opacity="0.48"/>
+<circle cx="948.69" cy="72.45" r="0.5" fill="#E6F1FF" opacity="0.24"/>
+<circle cx="540.39" cy="222.5" r="0.8" fill="#E6F1FF" opacity="0.36"/>
+<circle cx="1034.4" cy="56.18" r="1.1" fill="#E6F1FF" opacity="0.19"/>
+<circle cx="776.49" cy="279.48" r="0.5" fill="#E6F1FF" opacity="0.59"/>
+<circle cx="1094.59" cy="427.37" r="0.5" fill="#E6F1FF" opacity="0.33"/>
+<circle cx="578.38" cy="435.03" r="0.5" fill="#E6F1FF" opacity="0.22"/>
+<circle cx="22.5" cy="207.4" r="0.8" fill="#E6F1FF" opacity="0.28"/>
+<circle cx="828.05" cy="370.64" r="1.1" fill="#E6F1FF" opacity="0.45"/>
+<circle cx="584.54" cy="111.15" r="0.5" fill="#E6F1FF" opacity="0.59"/>
+<circle cx="691.85" cy="280.25" r="1.1" fill="#E6F1FF" opacity="0.29"/>
+<circle cx="78.17" cy="248.86" r="1.1" fill="#E6F1FF" opacity="0.22"/>
+<circle cx="1134.5" cy="58.45" r="0.5" fill="#E6F1FF" opacity="0.18"/>
+<circle cx="98.83" cy="433.67" r="0.8" fill="#E6F1FF" opacity="0.20"/>
+<circle cx="1052.73" cy="138.18" r="1.1" fill="#E6F1FF" opacity="0.17"/>
+<circle cx="115.1" cy="335.54" r="1.1" fill="#E6F1FF" opacity="0.39"/>
+<circle cx="1104.26" cy="118.04" r="1.1" fill="#E6F1FF" opacity="0.29"/>
+<circle cx="328.11" cy="82.82" r="1.1" fill="#E6F1FF" opacity="0.28"/>
+<circle cx="386.77" cy="380.89" r="0.5" fill="#E6F1FF" opacity="0.15"/>
+<circle cx="740.54" cy="290.24" r="0.5" fill="#E6F1FF" opacity="0.18"/>
+<ellipse class="ring" cx="600" cy="280" rx="205" ry="88" fill="none" stroke="#00F0FF" stroke-opacity=".35" stroke-dasharray="2 7"/>
+<ellipse class="ring" cx="600" cy="280" rx="360" ry="128" fill="none" stroke="#8B5CF6" stroke-opacity=".35" stroke-dasharray="2 7"/>
+<ellipse class="ring" cx="600" cy="280" rx="505" ry="176" fill="none" stroke="#FF2BD6" stroke-opacity=".35" stroke-dasharray="2 7"/>
+<circle class="pulse" cx="600" cy="280" r="52" fill="none" stroke="#00F0FF" stroke-width="1.5"/>
+<circle class="pulse" cx="600" cy="280" r="52" fill="none" stroke="#FF2BD6" stroke-width="1.5" style="animation-delay:-1.6s"/>
+<circle cx="600" cy="280" r="70" fill="#8B5CF6" opacity=".35" filter="url(#bloom)"/>
+<circle class="core" cx="600" cy="280" r="52" fill="url(#coreFill)" stroke="#00F0FF" stroke-width="1.5"/>
+<text class="sans b" x="600" y="291" text-anchor="middle" font-size="32" fill="url(#coreText)">SG</text>
+<g><animateMotion dur="20s" begin="-0s" repeatCount="indefinite" calcMode="paced" path="M600,368 A205,88 0 1,1 600,192 A205,88 0 1,1 600,368"/><animate attributeName="opacity" dur="20s" begin="-0s" repeatCount="indefinite" values="1;.35;1" keyTimes="0;.5;1"/><g><animateTransform attributeName="transform" type="scale" dur="20s" begin="-0s" repeatCount="indefinite" values="1;.78;1" keyTimes="0;.5;1"/><rect x="-40.2" y="-15" width="80.4" height="30" rx="15" fill="#0B0F24" stroke="#00F0FF" stroke-opacity=".85"/><circle cx="-27.2" cy="0" r="3" fill="#00F0FF"/><text x="7" y="5" text-anchor="middle" font-size="14" fill="#E6F1FF">Python</text></g></g>
+<g><animateMotion dur="20s" begin="-5s" repeatCount="indefinite" calcMode="paced" path="M600,368 A205,88 0 1,1 600,192 A205,88 0 1,1 600,368"/><animate attributeName="opacity" dur="20s" begin="-5s" repeatCount="indefinite" values="1;.35;1" keyTimes="0;.5;1"/><g><animateTransform attributeName="transform" type="scale" dur="20s" begin="-5s" repeatCount="indefinite" values="1;.78;1" keyTimes="0;.5;1"/><rect x="-57" y="-15" width="114" height="30" rx="15" fill="#0B0F24" stroke="#00F0FF" stroke-opacity=".85"/><circle cx="-44" cy="0" r="3" fill="#00F0FF"/><text x="7" y="5" text-anchor="middle" font-size="14" fill="#E6F1FF">TypeScript</text></g></g>
+<g><animateMotion dur="20s" begin="-10s" repeatCount="indefinite" calcMode="paced" path="M600,368 A205,88 0 1,1 600,192 A205,88 0 1,1 600,368"/><animate attributeName="opacity" dur="20s" begin="-10s" repeatCount="indefinite" values="1;.35;1" keyTimes="0;.5;1"/><g><animateTransform attributeName="transform" type="scale" dur="20s" begin="-10s" repeatCount="indefinite" values="1;.78;1" keyTimes="0;.5;1"/><rect x="-31.8" y="-15" width="63.6" height="30" rx="15" fill="#0B0F24" stroke="#00F0FF" stroke-opacity=".85"/><circle cx="-18.8" cy="0" r="3" fill="#00F0FF"/><text x="7" y="5" text-anchor="middle" font-size="14" fill="#E6F1FF">Rust</text></g></g>
+<g><animateMotion dur="20s" begin="-15s" repeatCount="indefinite" calcMode="paced" path="M600,368 A205,88 0 1,1 600,192 A205,88 0 1,1 600,368"/><animate attributeName="opacity" dur="20s" begin="-15s" repeatCount="indefinite" values="1;.35;1" keyTimes="0;.5;1"/><g><animateTransform attributeName="transform" type="scale" dur="20s" begin="-15s" repeatCount="indefinite" values="1;.78;1" keyTimes="0;.5;1"/><rect x="-31.8" y="-15" width="63.6" height="30" rx="15" fill="#0B0F24" stroke="#00F0FF" stroke-opacity=".85"/><circle cx="-18.8" cy="0" r="3" fill="#00F0FF"/><text x="7" y="5" text-anchor="middle" font-size="14" fill="#E6F1FF">Java</text></g></g>
+<g><animateMotion dur="30s" begin="-0s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear" path="M600,408 A360,128 0 1,1 600,152 A360,128 0 1,1 600,408"/><animate attributeName="opacity" dur="30s" begin="-0s" repeatCount="indefinite" values="1;.35;1" keyTimes="0;.5;1"/><g><animateTransform attributeName="transform" type="scale" dur="30s" begin="-0s" repeatCount="indefinite" values="1;.78;1" keyTimes="0;.5;1"/><rect x="-44.4" y="-15" width="88.8" height="30" rx="15" fill="#0B0F24" stroke="#8B5CF6" stroke-opacity=".85"/><circle cx="-31.4" cy="0" r="3" fill="#8B5CF6"/><text x="7" y="5" text-anchor="middle" font-size="14" fill="#E6F1FF">FastAPI</text></g></g>
+<g><animateMotion dur="30s" begin="-4.29s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear" path="M600,408 A360,128 0 1,1 600,152 A360,128 0 1,1 600,408"/><animate attributeName="opacity" dur="30s" begin="-4.29s" repeatCount="indefinite" values="1;.35;1" keyTimes="0;.5;1"/><g><animateTransform attributeName="transform" type="scale" dur="30s" begin="-4.29s" repeatCount="indefinite" values="1;.78;1" keyTimes="0;.5;1"/><rect x="-36" y="-15" width="72" height="30" rx="15" fill="#0B0F24" stroke="#8B5CF6" stroke-opacity=".85"/><circle cx="-23" cy="0" r="3" fill="#8B5CF6"/><text x="7" y="5" text-anchor="middle" font-size="14" fill="#E6F1FF">React</text></g></g>
+<g><animateMotion dur="30s" begin="-8.57s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear" path="M600,408 A360,128 0 1,1 600,152 A360,128 0 1,1 600,408"/><animate attributeName="opacity" dur="30s" begin="-8.57s" repeatCount="indefinite" values="1;.35;1" keyTimes="0;.5;1"/><g><animateTransform attributeName="transform" type="scale" dur="30s" begin="-8.57s" repeatCount="indefinite" values="1;.78;1" keyTimes="0;.5;1"/><rect x="-44.4" y="-15" width="88.8" height="30" rx="15" fill="#0B0F24" stroke="#8B5CF6" stroke-opacity=".85"/><circle cx="-31.4" cy="0" r="3" fill="#8B5CF6"/><text x="7" y="5" text-anchor="middle" font-size="14" fill="#E6F1FF">Next.js</text></g></g>
+<g><animateMotion dur="30s" begin="-12.86s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear" path="M600,408 A360,128 0 1,1 600,152 A360,128 0 1,1 600,408"/><animate attributeName="opacity" dur="30s" begin="-12.86s" repeatCount="indefinite" values="1;.35;1" keyTimes="0;.5;1"/><g><animateTransform attributeName="transform" type="scale" dur="30s" begin="-12.86s" repeatCount="indefinite" values="1;.78;1" keyTimes="0;.5;1"/><rect x="-40.2" y="-15" width="80.4" height="30" rx="15" fill="#0B0F24" stroke="#8B5CF6" stroke-opacity=".85"/><circle cx="-27.2" cy="0" r="3" fill="#8B5CF6"/><text x="7" y="5" text-anchor="middle" font-size="14" fill="#E6F1FF">Django</text></g></g>
+<g><animateMotion dur="30s" begin="-17.14s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear" path="M600,408 A360,128 0 1,1 600,152 A360,128 0 1,1 600,408"/><animate attributeName="opacity" dur="30s" begin="-17.14s" repeatCount="indefinite" values="1;.35;1" keyTimes="0;.5;1"/><g><animateTransform attributeName="transform" type="scale" dur="30s" begin="-17.14s" repeatCount="indefinite" values="1;.78;1" keyTimes="0;.5;1"/><rect x="-40.2" y="-15" width="80.4" height="30" rx="15" fill="#0B0F24" stroke="#8B5CF6" stroke-opacity=".85"/><circle cx="-27.2" cy="0" r="3" fill="#8B5CF6"/><text x="7" y="5" text-anchor="middle" font-size="14" fill="#E6F1FF">Svelte</text></g></g>
+<g><animateMotion dur="30s" begin="-21.43s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear" path="M600,408 A360,128 0 1,1 600,152 A360,128 0 1,1 600,408"/><animate attributeName="opacity" dur="30s" begin="-21.43s" repeatCount="indefinite" values="1;.35;1" keyTimes="0;.5;1"/><g><animateTransform attributeName="transform" type="scale" dur="30s" begin="-21.43s" repeatCount="indefinite" values="1;.78;1" keyTimes="0;.5;1"/><rect x="-44.4" y="-15" width="88.8" height="30" rx="15" fill="#0B0F24" stroke="#8B5CF6" stroke-opacity=".85"/><circle cx="-31.4" cy="0" r="3" fill="#8B5CF6"/><text x="7" y="5" text-anchor="middle" font-size="14" fill="#E6F1FF">Node.js</text></g></g>
+<g><animateMotion dur="30s" begin="-25.71s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear" path="M600,408 A360,128 0 1,1 600,152 A360,128 0 1,1 600,408"/><animate attributeName="opacity" dur="30s" begin="-25.71s" repeatCount="indefinite" values="1;.35;1" keyTimes="0;.5;1"/><g><animateTransform attributeName="transform" type="scale" dur="30s" begin="-25.71s" repeatCount="indefinite" values="1;.78;1" keyTimes="0;.5;1"/><rect x="-36" y="-15" width="72" height="30" rx="15" fill="#0B0F24" stroke="#8B5CF6" stroke-opacity=".85"/><circle cx="-23" cy="0" r="3" fill="#8B5CF6"/><text x="7" y="5" text-anchor="middle" font-size="14" fill="#E6F1FF">Flask</text></g></g>
+<g><animateMotion dur="44s" begin="-0s" repeatCount="indefinite" calcMode="paced" path="M600,456 A505,176 0 1,1 600,104 A505,176 0 1,1 600,456"/><animate attributeName="opacity" dur="44s" begin="-0s" repeatCount="indefinite" values="1;.35;1" keyTimes="0;.5;1"/><g><animateTransform attributeName="transform" type="scale" dur="44s" begin="-0s" repeatCount="indefinite" values="1;.78;1" keyTimes="0;.5;1"/><rect x="-57" y="-15" width="114" height="30" rx="15" fill="#0B0F24" stroke="#FF2BD6" stroke-opacity=".85"/><circle cx="-44" cy="0" r="3" fill="#FF2BD6"/><text x="7" y="5" text-anchor="middle" font-size="14" fill="#E6F1FF">PostgreSQL</text></g></g>
+<g><animateMotion dur="44s" begin="-4.89s" repeatCount="indefinite" calcMode="paced" path="M600,456 A505,176 0 1,1 600,104 A505,176 0 1,1 600,456"/><animate attributeName="opacity" dur="44s" begin="-4.89s" repeatCount="indefinite" values="1;.35;1" keyTimes="0;.5;1"/><g><animateTransform attributeName="transform" type="scale" dur="44s" begin="-4.89s" repeatCount="indefinite" values="1;.78;1" keyTimes="0;.5;1"/><rect x="-36" y="-15" width="72" height="30" rx="15" fill="#0B0F24" stroke="#FF2BD6" stroke-opacity=".85"/><circle cx="-23" cy="0" r="3" fill="#FF2BD6"/><text x="7" y="5" text-anchor="middle" font-size="14" fill="#E6F1FF">Redis</text></g></g>
+<g><animateMotion dur="44s" begin="-9.78s" repeatCount="indefinite" calcMode="paced" path="M600,456 A505,176 0 1,1 600,104 A505,176 0 1,1 600,456"/><animate attributeName="opacity" dur="44s" begin="-9.78s" repeatCount="indefinite" values="1;.35;1" keyTimes="0;.5;1"/><g><animateTransform attributeName="transform" type="scale" dur="44s" begin="-9.78s" repeatCount="indefinite" values="1;.78;1" keyTimes="0;.5;1"/><rect x="-40.2" y="-15" width="80.4" height="30" rx="15" fill="#0B0F24" stroke="#FF2BD6" stroke-opacity=".85"/><circle cx="-27.2" cy="0" r="3" fill="#FF2BD6"/><text x="7" y="5" text-anchor="middle" font-size="14" fill="#E6F1FF">Docker</text></g></g>
+<g><animateMotion dur="44s" begin="-14.67s" repeatCount="indefinite" calcMode="paced" path="M600,456 A505,176 0 1,1 600,104 A505,176 0 1,1 600,456"/><animate attributeName="opacity" dur="44s" begin="-14.67s" repeatCount="indefinite" values="1;.35;1" keyTimes="0;.5;1"/><g><animateTransform attributeName="transform" type="scale" dur="44s" begin="-14.67s" repeatCount="indefinite" values="1;.78;1" keyTimes="0;.5;1"/><rect x="-27.6" y="-15" width="55.2" height="30" rx="15" fill="#0B0F24" stroke="#FF2BD6" stroke-opacity=".85"/><circle cx="-14.6" cy="0" r="3" fill="#FF2BD6"/><text x="7" y="5" text-anchor="middle" font-size="14" fill="#E6F1FF">AWS</text></g></g>
+<g><animateMotion dur="44s" begin="-19.56s" repeatCount="indefinite" calcMode="paced" path="M600,456 A505,176 0 1,1 600,104 A505,176 0 1,1 600,456"/><animate attributeName="opacity" dur="44s" begin="-19.56s" repeatCount="indefinite" values="1;.35;1" keyTimes="0;.5;1"/><g><animateTransform attributeName="transform" type="scale" dur="44s" begin="-19.56s" repeatCount="indefinite" values="1;.78;1" keyTimes="0;.5;1"/><rect x="-57" y="-15" width="114" height="30" rx="15" fill="#0B0F24" stroke="#FF2BD6" stroke-opacity=".85"/><circle cx="-44" cy="0" r="3" fill="#FF2BD6"/><text x="7" y="5" text-anchor="middle" font-size="14" fill="#E6F1FF">LLMs · RAG</text></g></g>
+<g><animateMotion dur="44s" begin="-24.44s" repeatCount="indefinite" calcMode="paced" path="M600,456 A505,176 0 1,1 600,104 A505,176 0 1,1 600,456"/><animate attributeName="opacity" dur="44s" begin="-24.44s" repeatCount="indefinite" values="1;.35;1" keyTimes="0;.5;1"/><g><animateTransform attributeName="transform" type="scale" dur="44s" begin="-24.44s" repeatCount="indefinite" values="1;.78;1" keyTimes="0;.5;1"/><rect x="-57" y="-15" width="114" height="30" rx="15" fill="#0B0F24" stroke="#FF2BD6" stroke-opacity=".85"/><circle cx="-44" cy="0" r="3" fill="#FF2BD6"/><text x="7" y="5" text-anchor="middle" font-size="14" fill="#E6F1FF">OpenSearch</text></g></g>
+<g><animateMotion dur="44s" begin="-29.33s" repeatCount="indefinite" calcMode="paced" path="M600,456 A505,176 0 1,1 600,104 A505,176 0 1,1 600,456"/><animate attributeName="opacity" dur="44s" begin="-29.33s" repeatCount="indefinite" values="1;.35;1" keyTimes="0;.5;1"/><g><animateTransform attributeName="transform" type="scale" dur="44s" begin="-29.33s" repeatCount="indefinite" values="1;.78;1" keyTimes="0;.5;1"/><rect x="-73.8" y="-15" width="147.6" height="30" rx="15" fill="#0B0F24" stroke="#FF2BD6" stroke-opacity=".85"/><circle cx="-60.8" cy="0" r="3" fill="#FF2BD6"/><text x="7" y="5" text-anchor="middle" font-size="14" fill="#E6F1FF">GitHub Actions</text></g></g>
+<g><animateMotion dur="44s" begin="-34.22s" repeatCount="indefinite" calcMode="paced" path="M600,456 A505,176 0 1,1 600,104 A505,176 0 1,1 600,456"/><animate attributeName="opacity" dur="44s" begin="-34.22s" repeatCount="indefinite" values="1;.35;1" keyTimes="0;.5;1"/><g><animateTransform attributeName="transform" type="scale" dur="44s" begin="-34.22s" repeatCount="indefinite" values="1;.78;1" keyTimes="0;.5;1"/><rect x="-44.4" y="-15" width="88.8" height="30" rx="15" fill="#0B0F24" stroke="#FF2BD6" stroke-opacity=".85"/><circle cx="-31.4" cy="0" r="3" fill="#FF2BD6"/><text x="7" y="5" text-anchor="middle" font-size="14" fill="#E6F1FF">MongoDB</text></g></g>
+<g><animateMotion dur="44s" begin="-39.11s" repeatCount="indefinite" calcMode="paced" path="M600,456 A505,176 0 1,1 600,104 A505,176 0 1,1 600,456"/><animate attributeName="opacity" dur="44s" begin="-39.11s" repeatCount="indefinite" values="1;.35;1" keyTimes="0;.5;1"/><g><animateTransform attributeName="transform" type="scale" dur="44s" begin="-39.11s" repeatCount="indefinite" values="1;.78;1" keyTimes="0;.5;1"/><rect x="-52.8" y="-15" width="105.6" height="30" rx="15" fill="#0B0F24" stroke="#FF2BD6" stroke-opacity=".85"/><circle cx="-39.8" cy="0" r="3" fill="#FF2BD6"/><text x="7" y="5" text-anchor="middle" font-size="14" fill="#E6F1FF">Terraform</text></g></g>
+<text x="396.2" y="536" font-size="13" fill="#00F0FF" letter-spacing=".5">● languages</text>
+<text x="522" y="536" font-size="13" fill="#8B5CF6" letter-spacing=".5">● frameworks</text>
+<text x="655.6" y="536" font-size="13" fill="#FF2BD6" letter-spacing=".5">● data · cloud · AI</text>
+<path d="M14,36 V14 H36" fill="none" stroke="#8B5CF6" stroke-width="2" opacity="0.6"/><path d="M1164,14 H1186 V36" fill="none" stroke="#8B5CF6" stroke-width="2" opacity="0.6"/><path d="M14,524 V546 H36" fill="none" stroke="#8B5CF6" stroke-width="2" opacity="0.6"/><path d="M1164,546 H1186 V524" fill="none" stroke="#8B5CF6" stroke-width="2" opacity="0.6"/>
+</svg>

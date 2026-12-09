@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="600" height="300" viewBox="0 0 600 300" role="img" aria-label="automating-geoAI — An LLM agent that routes geospatial questions to IBM × NASA Prithvi foundation models and maps the answer.">
+<title>automating-geoAI — An LLM agent that routes geospatial questions to IBM × NASA Prithvi foundation models and maps the answer.</title>
+<style>
+text{font-family:'JetBrains Mono','Fira Code','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace;white-space:pre}
+.sans{font-family:'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif}
+.b{font-weight:700}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+.run{animation:run 7s linear infinite}
+@keyframes run{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
+.cur{animation:blink 1s steps(1,end) infinite}
+@keyframes blink{0%,50%{opacity:1}51%,100%{opacity:0}}
+.live{animation:live 1.6s ease-in-out infinite}
+@keyframes live{0%,100%{opacity:1}50%{opacity:.25}}
+</style>
+<defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="3.5" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="bloom" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="9"/>
+</filter>
+<pattern id="scanlines" width="4" height="3" patternUnits="userSpaceOnUse">
+  <rect width="4" height="1" fill="#FFFFFF" opacity="0.025"/>
+</pattern>
+
+<radialGradient id="aura" cx=".1" cy=".1" r=".7">
+  <stop offset="0" stop-color="#FF2BD6" stop-opacity=".2"/><stop offset="1" stop-color="#FF2BD6" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect x="1" y="1" width="598" height="298" rx="18" fill="#05060F" stroke="#1C2347" stroke-width="1.5"/>
+<rect x="1" y="1" width="598" height="298" rx="18" fill="url(#aura)"/>
+<rect class="run" x="1" y="1" width="598" height="298" rx="18" fill="none" stroke="#FF2BD6" stroke-width="2" pathLength="1000" stroke-dasharray="110 890" filter="url(#glow)"/>
+<circle cx="502" cy="114" r="46" fill="none" stroke="#FF2BD6" stroke-opacity=".6" stroke-width="1.5"/><ellipse cx="502" cy="114" rx="46" ry="14" fill="none" stroke="#FF2BD6" stroke-opacity=".35"/><ellipse cx="502" cy="114" rx="18" ry="46" fill="none" stroke="#FF2BD6" stroke-opacity=".35"><animate attributeName="rx" values="2;46;2" dur="6s" repeatCount="indefinite"/></ellipse><circle r="4" fill="#FF2BD6"><animateMotion dur="5s" repeatCount="indefinite" path="M568,114 A66,20 0 1,1 436,114 A66,20 0 1,1 568,114"/></circle>
+<circle class="live" cx="36" cy="40" r="4" fill="#8B5CF6"/>
+<text x="48" y="44" font-size="12" letter-spacing="1.5"><tspan fill="#7F8BA8">MODULE_04</tspan><tspan fill="#3A4466">  //  </tspan><tspan fill="#8B5CF6">RESEARCH</tspan></text>
+<rect x="506.4" y="26" width="61.6" height="24" rx="12" fill="#3572A5" fill-opacity=".12" stroke="#3572A5" stroke-opacity=".7"/><text x="537.2" y="42" text-anchor="middle" font-size="11" fill="#3572A5" letter-spacing="1">PYTHON</text>
+<text class="b" x="32" y="100" font-size="28" fill="#E6F1FF">automating-geoAI</text>
+<rect x="32" y="114" width="46" height="3" rx="1.5" fill="#FF2BD6" filter="url(#glow)"/>
+<text x="32" y="150" font-size="15" fill="#B4C0DC">An LLM agent that routes geospatial</text>
+<text x="32" y="173" font-size="15" fill="#B4C0DC">questions to IBM × NASA Prithvi foundation</text>
+<text x="32" y="196" font-size="15" fill="#B4C0DC">models and maps the answer.</text>
+<rect x="32" y="242" width="88.8" height="26" rx="6" fill="#FF2BD6" fill-opacity=".08" stroke="#FF2BD6" stroke-opacity=".5"/><text x="44" y="259.5" font-size="12" fill="#FF2BD6">llm agent</text>
+<rect x="130.8" y="242" width="117.6" height="26" rx="6" fill="#FF2BD6" fill-opacity=".08" stroke="#FF2BD6" stroke-opacity=".5"/><text x="142.8" y="259.5" font-size="12" fill="#FF2BD6">prithvi · hls</text>
+<rect x="258.4" y="242" width="153.6" height="26" rx="6" fill="#FF2BD6" fill-opacity=".08" stroke="#FF2BD6" stroke-opacity=".5"/><text x="270.4" y="259.5" font-size="12" fill="#FF2BD6">streamlit + docker</text>
+<text x="568" y="260" text-anchor="end" font-size="13" fill="#7F8BA8" letter-spacing="1">OPEN ↗</text>
+<path d="M10,24 V10 H24" fill="none" stroke="#FF2BD6" stroke-width="2" opacity="0.5"/><path d="M576,10 H590 V24" fill="none" stroke="#FF2BD6" stroke-width="2" opacity="0.5"/><path d="M10,276 V290 H24" fill="none" stroke="#FF2BD6" stroke-width="2" opacity="0.5"/><path d="M576,290 H590 V276" fill="none" stroke="#FF2BD6" stroke-width="2" opacity="0.5"/>
+</svg>

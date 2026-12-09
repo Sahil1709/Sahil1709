@@ -1,0 +1,48 @@
+name: telemetry
+
+# Re-renders assets/telemetry.svg (contributions, streaks, language mix) from the
+# GitHub API once a day, and commits it only when it changed.
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/telemetry.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: telemetry
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Render telemetry.svg
+        run: python scripts/telemetry.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_LOGIN: ${{ github.repository_owner }}
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/telemetry.svg
+          if git diff --cached --quiet; then
+            echo "telemetry unchanged"
+          else
+            git commit -m "chore: refresh telemetry"
+            git push
+          fi

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1200" height="616" viewBox="0 0 1200 616" role="img" aria-label="Terminal: whoami — Sahil Gupta, full-stack software engineer; trajectory and current work">
+<title>Terminal: whoami — Sahil Gupta, full-stack software engineer; trajectory and current work</title>
+<style>
+text{font-family:'JetBrains Mono','Fira Code','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace;white-space:pre}
+.sans{font-family:'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif}
+.b{font-weight:700}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+.cur{animation:blink 1s steps(1,end) infinite}
+@keyframes blink{0%,50%{opacity:1}51%,100%{opacity:0}}
+</style>
+<defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="3.5" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="bloom" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="9"/>
+</filter>
+<pattern id="scanlines" width="4" height="3" patternUnits="userSpaceOnUse">
+  <rect width="4" height="1" fill="#FFFFFF" opacity="0.025"/>
+</pattern>
+<clipPath id="c0"><rect x="218.4" y="72" height="28" width="0"><animate attributeName="width" calcMode="discrete" dur="0.3s" begin="0.85s" fill="freeze" values="0;9.6;19.2;28.8;38.4;48;57.6" keyTimes="0;0.17;0.33;0.5;0.67;0.83;1"/></rect></clipPath><clipPath id="c1"><rect x="218.4" y="170" height="28" width="0"><animate attributeName="width" calcMode="discrete" dur="1s" begin="2.38s" fill="freeze" values="0;9.6;19.2;28.8;38.4;48;57.6;67.2;76.8;86.4;96;105.6;115.2;124.8;134.4;144;153.6;163.2;172.8;182.4;192" keyTimes="0;0.05;0.1;0.15;0.2;0.25;0.3;0.35;0.4;0.45;0.5;0.55;0.6;0.65;0.7;0.75;0.8;0.85;0.9;0.95;1"/></rect></clipPath><clipPath id="c2"><rect x="218.4" y="380" height="28" width="0"><animate attributeName="width" calcMode="discrete" dur="0.4s" begin="4.97s" fill="freeze" values="0;9.6;19.2;28.8;38.4;48;57.6;67.2;76.8" keyTimes="0;0.12;0.25;0.38;0.5;0.62;0.75;0.88;1"/></rect></clipPath><clipPath id="c3"><rect x="218.4" y="506" height="28" width="0"><animate attributeName="width" calcMode="discrete" dur="0.3s" begin="6.69s" fill="freeze" values="0;9.6;19.2;28.8;38.4;48;57.6" keyTimes="0;0.17;0.33;0.5;0.67;0.83;1"/></rect></clipPath></defs>
+<rect x="1" y="1" width="1198" height="614" rx="16" fill="#070914" stroke="#1C2347" stroke-width="1.5"/>
+<path d="M1,44 H1199" stroke="#1C2347"/>
+<path d="M17,1 H1183 A16,16 0 0 1 1199,17 V44 H1 V17 A16,16 0 0 1 17,1 Z" fill="#0B0F24"/>
+<circle cx="26" cy="22" r="6.5" fill="#FF5F57"/><circle cx="48" cy="22" r="6.5" fill="#FEBC2E"/><circle cx="70" cy="22" r="6.5" fill="#28C840"/>
+<text x="600.0" y="27" text-anchor="middle" font-size="13" fill="#7F8BA8">sahil@neo-core: ~ — zsh — 120×23</text>
+<text x="1176" y="27" text-anchor="end" font-size="11" fill="#3A4466" letter-spacing="1">● REC</text>
+<text x="36" y="92" font-size="16" opacity="0"><tspan fill="#00F0FF">sahil</tspan><tspan fill="#7F8BA8">@</tspan><tspan fill="#00F0FF">neo-core</tspan><tspan fill="#7F8BA8">:</tspan><tspan fill="#8B5CF6">~</tspan><tspan fill="#FF2BD6"> $ </tspan><set attributeName="opacity" to="1" begin="0.6s" fill="freeze"/></text>
+<text x="218.4" y="92" font-size="16" fill="#E6F1FF" clip-path="url(#c0)" textLength="57.6" lengthAdjust="spacing">whoami</text>
+<rect x="219.4" y="77" width="9" height="19" fill="#00F0FF" opacity="0"><set attributeName="opacity" to="1" begin="0.6s"/><animate attributeName="x" calcMode="discrete" dur="0.3s" begin="0.85s" fill="freeze" values="219.4;229;238.6;248.2;257.8;267.4;277" keyTimes="0;0.17;0.33;0.5;0.67;0.83;1"/><set attributeName="opacity" to="0" begin="1.45s" fill="freeze"/></rect>
+<text x="36" y="120" font-size="16" opacity="0"><tspan fill="#FF2BD6">▸ </tspan><tspan fill="#E6F1FF" class="b">Sahil Gupta</tspan><tspan fill="#B4C0DC"> — full-stack software engineer who builds the whole thing:</tspan><set attributeName="opacity" to="1" begin="1.5s" fill="freeze"/></text>
+<text x="36" y="148" font-size="16" opacity="0"><tspan fill="#7F8BA8">  APIs that stay up · UIs that feel instant · data + LLM pipelines · the cloud underneath</tspan><set attributeName="opacity" to="1" begin="1.59s" fill="freeze"/></text>
+<text x="36" y="190" font-size="16" opacity="0"><tspan fill="#00F0FF">sahil</tspan><tspan fill="#7F8BA8">@</tspan><tspan fill="#00F0FF">neo-core</tspan><tspan fill="#7F8BA8">:</tspan><tspan fill="#8B5CF6">~</tspan><tspan fill="#FF2BD6"> $ </tspan><set attributeName="opacity" to="1" begin="2.13s" fill="freeze"/></text>
+<text x="218.4" y="190" font-size="16" fill="#E6F1FF" clip-path="url(#c1)" textLength="192" lengthAdjust="spacing">cat ./trajectory.log</text>
+<rect x="219.4" y="175" width="9" height="19" fill="#00F0FF" opacity="0"><set attributeName="opacity" to="1" begin="2.13s"/><animate attributeName="x" calcMode="discrete" dur="1s" begin="2.38s" fill="freeze" values="219.4;229;238.6;248.2;257.8;267.4;277;286.6;296.2;305.8;315.4;325;334.6;344.2;353.8;363.4;373;382.6;392.2;401.8;411.4" keyTimes="0;0.05;0.1;0.15;0.2;0.25;0.3;0.35;0.4;0.45;0.5;0.55;0.6;0.65;0.7;0.75;0.8;0.85;0.9;0.95;1"/><set attributeName="opacity" to="0" begin="3.68s" fill="freeze"/></rect>
+<text x="36" y="218" font-size="16" opacity="0"><tspan fill="#00F0FF">  2025  </tspan><tspan fill="#FF2BD6">▸ </tspan><tspan fill="#E6F1FF">M.S. Computer Science</tspan><tspan fill="#7F8BA8">  ·  University of San Francisco · GPA 3.75</tspan><set attributeName="opacity" to="1" begin="3.73s" fill="freeze"/></text>
+<text x="36" y="246" font-size="16" opacity="0"><tspan fill="#00F0FF">  2024  </tspan><tspan fill="#FF2BD6">▸ </tspan><tspan fill="#E6F1FF">Research Assistant</tspan><tspan fill="#7F8BA8">  ·  LLM recommendation systems @ USF</tspan><set attributeName="opacity" to="1" begin="3.82s" fill="freeze"/></text>
+<text x="36" y="274" font-size="16" opacity="0"><tspan fill="#00F0FF">  2024  </tspan><tspan fill="#FF2BD6">▸ </tspan><tspan fill="#E6F1FF">Software Engineer Intern</tspan><tspan fill="#7F8BA8">  ·  Redis cache + test framework @ Mann Consulting</tspan><set attributeName="opacity" to="1" begin="3.91s" fill="freeze"/></text>
+<text x="36" y="302" font-size="16" opacity="0"><tspan fill="#00F0FF">  2023  </tspan><tspan fill="#FF2BD6">▸ </tspan><tspan fill="#E6F1FF">Teaching Assistant</tspan><tspan fill="#7F8BA8">  ·  CS 315 Computer Architecture (RISC-V)</tspan><set attributeName="opacity" to="1" begin="4s" fill="freeze"/></text>
+<text x="36" y="330" font-size="16" opacity="0"><tspan fill="#00F0FF">  2023  </tspan><tspan fill="#FF2BD6">▸ </tspan><tspan fill="#E6F1FF">B.E. Computer Engineering</tspan><tspan fill="#7F8BA8">  ·  University of Mumbai · GPA 4.0</tspan><set attributeName="opacity" to="1" begin="4.09s" fill="freeze"/></text>
+<text x="36" y="358" font-size="16" opacity="0"><tspan fill="#00F0FF">  2021  </tspan><tspan fill="#FF2BD6">▸ </tspan><tspan fill="#E6F1FF">Web &amp; Full-stack Intern</tspan><tspan fill="#7F8BA8">  ·  Next.js, Django REST, React</tspan><set attributeName="opacity" to="1" begin="4.18s" fill="freeze"/></text>
+<text x="36" y="400" font-size="16" opacity="0"><tspan fill="#00F0FF">sahil</tspan><tspan fill="#7F8BA8">@</tspan><tspan fill="#00F0FF">neo-core</tspan><tspan fill="#7F8BA8">:</tspan><tspan fill="#8B5CF6">~</tspan><tspan fill="#FF2BD6"> $ </tspan><set attributeName="opacity" to="1" begin="4.72s" fill="freeze"/></text>
+<text x="218.4" y="400" font-size="16" fill="#E6F1FF" clip-path="url(#c2)" textLength="76.8" lengthAdjust="spacing">ls ./now</text>
+<rect x="219.4" y="385" width="9" height="19" fill="#00F0FF" opacity="0"><set attributeName="opacity" to="1" begin="4.72s"/><animate attributeName="x" calcMode="discrete" dur="0.4s" begin="4.97s" fill="freeze" values="219.4;229;238.6;248.2;257.8;267.4;277;286.6;296.2" keyTimes="0;0.12;0.25;0.38;0.5;0.62;0.75;0.88;1"/><set attributeName="opacity" to="0" begin="5.67s" fill="freeze"/></rect>
+<text x="36" y="428" font-size="16" opacity="0"><tspan fill="#B6FF3B">  rxcel/     </tspan><tspan fill="#B4C0DC">a Rust spreadsheet engine that opens 3M-row CSVs in under 2 seconds</tspan><set attributeName="opacity" to="1" begin="5.72s" fill="freeze"/></text>
+<text x="36" y="456" font-size="16" opacity="0"><tspan fill="#B6FF3B">  agents/    </tspan><tspan fill="#B4C0DC">LLM tooling, RAG pipelines and agentic developer workflows</tspan><set attributeName="opacity" to="1" begin="5.81s" fill="freeze"/></text>
+<text x="36" y="484" font-size="16" opacity="0"><tspan fill="#B6FF3B">  prod/      </tspan><tspan fill="#B4C0DC">APIs, search and data platforms that real users depend on</tspan><set attributeName="opacity" to="1" begin="5.9s" fill="freeze"/></text>
+<text x="36" y="526" font-size="16" opacity="0"><tspan fill="#00F0FF">sahil</tspan><tspan fill="#7F8BA8">@</tspan><tspan fill="#00F0FF">neo-core</tspan><tspan fill="#7F8BA8">:</tspan><tspan fill="#8B5CF6">~</tspan><tspan fill="#FF2BD6"> $ </tspan><set attributeName="opacity" to="1" begin="6.44s" fill="freeze"/></text>
+<text x="218.4" y="526" font-size="16" fill="#E6F1FF" clip-path="url(#c3)" textLength="57.6" lengthAdjust="spacing">uptime</text>
+<rect x="219.4" y="511" width="9" height="19" fill="#00F0FF" opacity="0"><set attributeName="opacity" to="1" begin="6.44s"/><animate attributeName="x" calcMode="discrete" dur="0.3s" begin="6.69s" fill="freeze" values="219.4;229;238.6;248.2;257.8;267.4;277" keyTimes="0;0.17;0.33;0.5;0.67;0.83;1"/><set attributeName="opacity" to="0" begin="7.29s" fill="freeze"/></rect>
+<text x="36" y="554" font-size="16" opacity="0"><tspan fill="#7F8BA8">  online since 2020 · 70+ public repos · status: </tspan><tspan fill="#B6FF3B" class="b">shipping</tspan><set attributeName="opacity" to="1" begin="7.34s" fill="freeze"/></text>
+<text x="36" y="582" font-size="16" opacity="0"><tspan fill="#00F0FF">sahil</tspan><tspan fill="#7F8BA8">@</tspan><tspan fill="#00F0FF">neo-core</tspan><tspan fill="#7F8BA8">:</tspan><tspan fill="#8B5CF6">~</tspan><tspan fill="#FF2BD6"> $ </tspan><set attributeName="opacity" to="1" begin="7.88s" fill="freeze"/></text>
+<g class="cur"><rect x="219.4" y="567" width="9" height="19" fill="#00F0FF" opacity="0"><set attributeName="opacity" to="1" begin="7.88s" fill="freeze"/></rect></g>
+<rect width="1200" height="616" rx="16" fill="url(#scanlines)"/>
+</svg>

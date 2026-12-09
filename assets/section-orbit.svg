@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="02 TECH ORBIT — what I build with">
+<title>02 TECH ORBIT — what I build with</title>
+<style>
+text{font-family:'JetBrains Mono','Fira Code','SF Mono','Cascadia Code',Menlo,Consolas,'Liberation Mono',monospace;white-space:pre}
+.sans{font-family:'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif}
+.b{font-weight:700}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+.dot{animation:travel 5s cubic-bezier(.6,0,.4,1) infinite}
+@keyframes travel{from{transform:translateX(0);opacity:0}10%{opacity:1}90%{opacity:1}to{transform:translateX(744.4px);opacity:0}}
+</style>
+<defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="3.5" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="bloom" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="9"/>
+</filter>
+<pattern id="scanlines" width="4" height="3" patternUnits="userSpaceOnUse">
+  <rect width="4" height="1" fill="#FFFFFF" opacity="0.025"/>
+</pattern>
+
+<linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#FF2BD6" stop-opacity=".9"/><stop offset=".5" stop-color="#8B5CF6" stop-opacity=".5"/>
+  <stop offset="1" stop-color="#00F0FF" stop-opacity=".15"/>
+</linearGradient>
+</defs>
+<text x="8" y="40" font-size="22" class="b"><tspan fill="#FF2BD6">▸ 02</tspan><tspan fill="#E6F1FF"> // TECH ORBIT</tspan><tspan font-size="13" font-weight="400" fill="#7F8BA8">   what I build with</tspan></text>
+<rect x="425.6" y="32" width="744.4" height="1.5" fill="url(#rule)"/>
+<circle class="dot" cx="425.6" cy="32.75" r="3" fill="#00F0FF" filter="url(#glow)"/>
+<path d="M1178,26 l7,7 l-7,7 l-7,-7 Z" fill="none" stroke="#00F0FF" stroke-width="1.5"/>
+</svg>
